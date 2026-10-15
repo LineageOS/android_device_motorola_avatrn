@@ -38,7 +38,8 @@ PRODUCT_PACKAGES += \
     LineageSdkResDevice \
     LineageSystemUIResDevice \
     SettingsResDevice \
-    SystemUIResDevice
+    SystemUIResDevice \
+    WifiResQca6750
 
 # Audio
 PRODUCT_COPY_FILES += \
