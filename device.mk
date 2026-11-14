@@ -38,7 +38,8 @@ PRODUCT_PACKAGES += \
     LineageSdkResDevice \
     LineageSystemUIResDevice \
     SettingsResDevice \
-    SystemUIResDevice
+    SystemUIResDevice \
+    WifiResDevice
 
 # Audio
 PRODUCT_COPY_FILES += \
