@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63d7bc50_3548dfcd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38625
+      },
+      "writtenOn": "2026-11-14T06:26:34Z",
+      "side": 1,
+      "message": "Suggested fix for https://github.com/LineageOS/issues/issues/1049",
+      "revId": "557ef937f0f48831d6d22acfa03197a447ede418",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
