@@ -35,5 +35,5 @@ PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct="avatrn_g" \
-    BuildDesc="avatrn_g-user 16 W1UANS36H.29-25-2-6 9d51f-e4bde5 release-keys MW-413" \
-    BuildFingerprint="motorola/avatrn_g/avatrn:16/W1UANS36H.29-25-2-6/9d51f-e4bde5:user/release-keys"
+    BuildDesc="avatrn_g-user 16 W1UANS36H.29-25-2-8 0ab628-b93844 release-keys MW-413" \
+    BuildFingerprint="motorola/avatrn_g/avatrn:16/W1UANS36H.29-25-2-8/0ab628-b93844:user/release-keys"
